@@ -46,10 +46,47 @@
     .farm-gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
     .farm-gallery-item:hover img{transform:scale(1.025)}
 
+
+    /* Product detail — premium store layout */
+    .product-detail-wrap{max-width:1220px;margin:0 auto 86px;padding:0 24px}
+    .detail-tabs{display:flex;justify-content:center;gap:8px;margin:0 0 24px;flex-wrap:wrap}
+    .detail-tab{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:700;font-size:13px}
+    .detail-tab.active{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
+    .product-detail{display:none;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 12px 34px rgba(37,52,40,.05)}
+    .product-detail.active{display:grid;grid-template-columns:1fr 1.08fr}
+    .detail-gallery{padding:28px;background:#fbfaf7;border-left:1px solid var(--line)}
+    .detail-main-image{background:#fff;border:1px solid var(--line);border-radius:12px;min-height:520px;display:grid;place-items:center;overflow:hidden}
+    .detail-main-image img{width:100%;height:100%;min-height:520px;object-fit:cover;display:block}
+    .detail-thumb-row{display:flex;gap:10px;margin-top:12px}
+    .detail-thumb{width:76px;height:76px;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff;padding:0;cursor:pointer}
+    .detail-thumb.active{border:2px solid #91b49a}.detail-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .detail-info{padding:38px 38px 34px}
+    .breadcrumb{font-size:11px;color:var(--muted);margin-bottom:10px}.detail-title{font-size:29px;line-height:1.45;margin:0 0 8px}
+    .detail-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:20px}
+    .detail-tag{padding:5px 9px;border-radius:999px;background:var(--green-soft);color:var(--green-dark);font-weight:700}
+    .option-title{font-weight:800;font-size:14px;margin:24px 0 10px}
+    .weight-options{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+    .weight-option{border:1px solid var(--line);border-radius:10px;background:#fff;padding:13px 10px;cursor:pointer;text-align:center;transition:.18s}
+    .weight-option:hover{border-color:#b9cbbd}.weight-option.active{border-color:#c88b6d;background:#fff7f3;box-shadow:inset 0 0 0 1px #c88b6d}
+    .weight-option b{display:block;font-size:14px;margin-bottom:3px}.weight-option span{font-size:12px;color:#4f5a52}
+    .pack-options{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+    .pack-option{border:1px solid var(--line);border-radius:10px;background:#fff;padding:13px 8px;text-align:center;cursor:pointer;font-size:12px}
+    .pack-option.active{border-color:#91b49a;background:#f4f8f3}.pack-icon{display:block;font-size:22px;margin-bottom:4px}
+    .purchase-box{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:end;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+    .qty-control{display:flex;direction:ltr;align-items:center;border:1px solid var(--line);border-radius:9px;overflow:hidden;height:48px;background:#fff}
+    .qty-control button{width:42px;height:48px;border:0;background:#f8f8f6;cursor:pointer;font-size:20px}.qty-control span{min-width:42px;text-align:center;font-weight:800}
+    .final-label{font-size:11px;color:var(--muted)}.final-price{font-size:25px;font-weight:900;color:#202720;line-height:1.25}
+    .detail-buy{margin-top:14px;width:100%;border:0;border-radius:9px;background:#86c69a;color:#173b24;padding:14px 18px;font-weight:900;font-size:15px;cursor:pointer}
+    .detail-buy:hover{filter:brightness(.97)}
+    .detail-note{margin-top:10px;font-size:11px;color:var(--muted)}
+    .detail-description{grid-column:1/-1;border-top:1px solid var(--line);padding:30px 38px;background:#fff}
+    .detail-description h3{margin:0 0 10px;font-size:20px}.detail-description p{margin:0;color:#606a63;font-size:13px;line-height:2}
+    .spec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.spec{background:#faf9f5;border:1px solid var(--line);border-radius:9px;padding:12px}.spec small{display:block;color:var(--muted);font-size:10px}.spec b{font-size:12px}
+
     footer{border-top:1px solid var(--line);padding:48px 24px 26px;background:#fff}.foot{max-width:1220px;margin:auto;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:36px}.foot h4{font-size:13px;margin:0 0 11px}.foot a{display:block;font-size:12px;color:#667069;margin:7px 0}.foot p{font-size:12px;color:var(--muted);max-width:300px}.copyright{max-width:1220px;margin:30px auto 0;padding-top:18px;border-top:1px solid var(--line);color:#8a928c;font-size:11px}
     .drawer{position:fixed;inset:0;z-index:60;pointer-events:none}.overlay{position:absolute;inset:0;background:#0006;opacity:0;transition:.2s}.panel{position:absolute;top:0;left:0;width:min(410px,92vw);height:100%;background:#fff;transform:translateX(-104%);transition:.25s;padding:24px;overflow:auto}.drawer.open{pointer-events:auto}.drawer.open .overlay{opacity:1}.drawer.open .panel{transform:none}.close{border:1px solid var(--line);background:#fff;border-radius:4px;padding:7px 10px;cursor:pointer}.cart-item{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.empty{text-align:center;color:var(--muted);padding:45px 0}.checkout{width:100%;margin-top:17px;background:var(--green-dark);color:#fff;border:0;border-radius:4px;padding:12px;cursor:pointer}.notice{font-size:11px;color:var(--muted);background:#f7f5ef;padding:10px;margin-top:10px}
-    @media(max-width:900px){.farm-gallery-grid{grid-template-columns:1fr 1fr}.farm-gallery-item:first-child{grid-column:1/-1;min-height:360px}.nav-main{grid-template-columns:1fr auto}.nav-side.right{display:none}.brand{text-align:right}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:46px 35px}.hero h1{font-size:39px}.benefits,.products,.guide-grid{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}.foot{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:560px){.farm-gallery{padding:0 14px}.farm-gallery-grid{grid-template-columns:1fr}.farm-gallery-item:first-child{grid-column:auto;min-height:300px}.farm-gallery-item{min-height:260px}.nav-main{padding:13px 14px}.nav-link{display:none}.brand-name{font-size:21px}.categories{justify-content:flex-start;padding:0 14px;gap:22px}.hero{padding:0 14px;margin-top:16px}.hero-copy{padding:35px 24px}.hero h1{font-size:33px}.hero-visual{min-height:310px}.hero-bowl{width:230px;height:130px}.benefits{grid-template-columns:repeat(2,1fr);padding:0 14px}.benefit:nth-child(2){border-left:none}.products{grid-template-columns:1fr}.section{padding:0 14px}.story-copy{padding:35px 25px}.guide-grid{grid-template-columns:1fr 1fr}.instagram{padding:27px;flex-direction:column;align-items:flex-start}.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
+    @media(max-width:900px){.product-detail.active{grid-template-columns:1fr}.detail-gallery{border-left:0;border-bottom:1px solid var(--line)}.spec-grid{grid-template-columns:repeat(2,1fr)}.farm-gallery-grid{grid-template-columns:1fr 1fr}.farm-gallery-item:first-child{grid-column:1/-1;min-height:360px}.nav-main{grid-template-columns:1fr auto}.nav-side.right{display:none}.brand{text-align:right}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:46px 35px}.hero h1{font-size:39px}.benefits,.products,.guide-grid{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}.foot{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.product-detail-wrap{padding:0 14px}.detail-info{padding:26px 20px}.detail-gallery{padding:14px}.detail-main-image,.detail-main-image img{min-height:360px}.weight-options,.pack-options{grid-template-columns:1fr}.purchase-box{grid-template-columns:1fr}.spec-grid{grid-template-columns:1fr 1fr}.farm-gallery{padding:0 14px}.farm-gallery-grid{grid-template-columns:1fr}.farm-gallery-item:first-child{grid-column:auto;min-height:300px}.farm-gallery-item{min-height:260px}.nav-main{padding:13px 14px}.nav-link{display:none}.brand-name{font-size:21px}.categories{justify-content:flex-start;padding:0 14px;gap:22px}.hero{padding:0 14px;margin-top:16px}.hero-copy{padding:35px 24px}.hero h1{font-size:33px}.hero-visual{min-height:310px}.hero-bowl{width:230px;height:130px}.benefits{grid-template-columns:repeat(2,1fr);padding:0 14px}.benefit:nth-child(2){border-left:none}.products{grid-template-columns:1fr}.section{padding:0 14px}.story-copy{padding:35px 25px}.guide-grid{grid-template-columns:1fr 1fr}.instagram{padding:27px;flex-direction:column;align-items:flex-start}.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
   </style>
 </head>
 <body>
@@ -101,7 +138,7 @@
               </select>
               <span class="price">۵٬۵۰۰٬۰۰۰ تومان</span>
             </div>
-            <button class="buy" onclick="addCart('پسته کله‌قوچی خام درجه‌یک')">افزودن به سبد</button>
+            <button class="buy" onclick="document.getElementById('kaleghoochi-detail').scrollIntoView({behavior:'smooth'});switchDetailById('raw')">مشاهده و انتخاب محصول</button>
           </div>
         </article>
 
@@ -120,9 +157,93 @@
               </select>
               <span class="price">۶٬۰۰۰٬۰۰۰ تومان</span>
             </div>
-            <button class="buy" onclick="addCart('پسته کله‌قوچی ترش درجه‌یک')">افزودن به سبد</button>
+            <button class="buy" onclick="document.getElementById('kaleghoochi-detail').scrollIntoView({behavior:'smooth'});switchDetailById('sour')">مشاهده و انتخاب محصول</button>
           </div>
         </article>
+      </div>
+    </section>
+
+
+    <section class="product-detail-wrap" id="kaleghoochi-detail">
+      <div class="section-title">
+        <small>خرید مستقیم از باغ</small>
+        <h2>پسته کله‌قوچی درجه‌یک</h2>
+        <p>نوع محصول، وزن و بسته‌بندی را انتخاب کنید.</p>
+      </div>
+
+      <div class="detail-tabs">
+        <button class="detail-tab active" onclick="switchDetail('raw',this)">کله‌قوچی خام</button>
+        <button class="detail-tab" onclick="switchDetail('sour',this)">کله‌قوچی ترش</button>
+      </div>
+
+      <div class="product-detail active" id="detail-raw" data-product="پسته کله‌قوچی خام درجه‌یک">
+        <div class="detail-gallery">
+          <div class="detail-main-image"><img id="raw-main-img" src="kham.png" alt="پسته کله‌قوچی خام درجه‌یک"></div>
+          <div class="detail-thumb-row"><button class="detail-thumb active"><img src="kham.png" alt="پسته کله‌قوچی خام"></button></div>
+        </div>
+        <div class="detail-info">
+          <div class="breadcrumb">فروشگاه / پسته / کله‌قوچی / خام</div>
+          <h2 class="detail-title">پسته کله‌قوچی خام درجه‌یک</h2>
+          <div class="detail-meta"><span class="detail-tag">محصول باغ خانوادگی</span><span>خام و بدون افزودنی</span><span>•</span><span>درجه‌یک</span></div>
+          <div class="option-title">وزن را انتخاب کنید</div>
+          <div class="weight-options">
+            <button class="weight-option" data-price="1375000" data-weight="۲۵۰ گرم" onclick="chooseWeight(this)"><b>۲۵۰ گرم</b><span>۱٬۳۷۵٬۰۰۰ تومان</span></button>
+            <button class="weight-option" data-price="2750000" data-weight="۵۰۰ گرم" onclick="chooseWeight(this)"><b>۵۰۰ گرم</b><span>۲٬۷۵۰٬۰۰۰ تومان</span></button>
+            <button class="weight-option active" data-price="5500000" data-weight="۱ کیلوگرم" onclick="chooseWeight(this)"><b>۱ کیلوگرم</b><span>۵٬۵۰۰٬۰۰۰ تومان</span></button>
+          </div>
+          <div class="option-title">بسته‌بندی را انتخاب کنید</div>
+          <div class="pack-options">
+            <button class="pack-option active" onclick="choosePack(this)"><span class="pack-icon">▱</span>پاکت زیپ‌دار</button>
+            <button class="pack-option" onclick="choosePack(this)"><span class="pack-icon">◯</span>قوطی فلزی</button>
+            <button class="pack-option" onclick="choosePack(this)"><span class="pack-icon">▭</span>بسته وکیوم</button>
+          </div>
+          <div class="purchase-box">
+            <div class="qty-control"><button onclick="changeDetailQty(this,-1)">−</button><span>1</span><button onclick="changeDetailQty(this,1)">+</button></div>
+            <div><div class="final-label">قیمت نهایی</div><div class="final-price" data-unit="5500000">۵٬۵۰۰٬۰۰۰ تومان</div></div>
+          </div>
+          <button class="detail-buy" onclick="addDetailToCart(this)">افزودن به سبد خرید</button>
+          <div class="detail-note">ارسال از شهرستان سبزوار • بسته‌بندی تازه پس از ثبت سفارش</div>
+        </div>
+        <div class="detail-description">
+          <h3>توضیحات محصول</h3>
+          <p>پسته کله‌قوچی خام درجه‌یک مزرعه پدر، محصول باغ خانوادگی ما در شهرستان سبزوار است. این محصول به‌صورت خام و بدون طعم‌دهنده عرضه می‌شود و با دانه‌های درشت و ظاهر چشمگیر، برای مصرف روزانه و پذیرایی مناسب است.</p>
+          <div class="spec-grid"><div class="spec"><small>رقم</small><b>کله‌قوچی</b></div><div class="spec"><small>نوع</small><b>خام</b></div><div class="spec"><small>کیفیت</small><b>درجه‌یک</b></div><div class="spec"><small>مبدأ</small><b>سبزوار، خراسان رضوی</b></div></div>
+        </div>
+      </div>
+
+      <div class="product-detail" id="detail-sour" data-product="پسته کله‌قوچی ترش درجه‌یک">
+        <div class="detail-gallery">
+          <div class="detail-main-image"><img id="sour-main-img" src="torsh.png" alt="پسته کله‌قوچی ترش درجه‌یک"></div>
+          <div class="detail-thumb-row"><button class="detail-thumb active"><img src="torsh.png" alt="پسته کله‌قوچی ترش"></button></div>
+        </div>
+        <div class="detail-info">
+          <div class="breadcrumb">فروشگاه / پسته / کله‌قوچی / ترش</div>
+          <h2 class="detail-title">پسته کله‌قوچی ترش درجه‌یک</h2>
+          <div class="detail-meta"><span class="detail-tag">محصول باغ خانوادگی</span><span>طعم ترش</span><span>•</span><span>درجه‌یک</span></div>
+          <div class="option-title">وزن را انتخاب کنید</div>
+          <div class="weight-options">
+            <button class="weight-option" data-price="1500000" data-weight="۲۵۰ گرم" onclick="chooseWeight(this)"><b>۲۵۰ گرم</b><span>۱٬۵۰۰٬۰۰۰ تومان</span></button>
+            <button class="weight-option" data-price="3000000" data-weight="۵۰۰ گرم" onclick="chooseWeight(this)"><b>۵۰۰ گرم</b><span>۳٬۰۰۰٬۰۰۰ تومان</span></button>
+            <button class="weight-option active" data-price="6000000" data-weight="۱ کیلوگرم" onclick="chooseWeight(this)"><b>۱ کیلوگرم</b><span>۶٬۰۰۰٬۰۰۰ تومان</span></button>
+          </div>
+          <div class="option-title">بسته‌بندی را انتخاب کنید</div>
+          <div class="pack-options">
+            <button class="pack-option active" onclick="choosePack(this)"><span class="pack-icon">▱</span>پاکت زیپ‌دار</button>
+            <button class="pack-option" onclick="choosePack(this)"><span class="pack-icon">◯</span>قوطی فلزی</button>
+            <button class="pack-option" onclick="choosePack(this)"><span class="pack-icon">▭</span>بسته وکیوم</button>
+          </div>
+          <div class="purchase-box">
+            <div class="qty-control"><button onclick="changeDetailQty(this,-1)">−</button><span>1</span><button onclick="changeDetailQty(this,1)">+</button></div>
+            <div><div class="final-label">قیمت نهایی</div><div class="final-price" data-unit="6000000">۶٬۰۰۰٬۰۰۰ تومان</div></div>
+          </div>
+          <button class="detail-buy" onclick="addDetailToCart(this)">افزودن به سبد خرید</button>
+          <div class="detail-note">ارسال از شهرستان سبزوار • بسته‌بندی تازه پس از ثبت سفارش</div>
+        </div>
+        <div class="detail-description">
+          <h3>توضیحات محصول</h3>
+          <p>پسته کله‌قوچی ترش درجه‌یک مزرعه پدر با طعم ترش، از پسته‌های درشت باغ خانوادگی ما تهیه می‌شود. این محصول برای پذیرایی و افرادی که طعم ترش را ترجیح می‌دهند مناسب است و پس از ثبت سفارش تازه بسته‌بندی می‌شود.</p>
+          <div class="spec-grid"><div class="spec"><small>رقم</small><b>کله‌قوچی</b></div><div class="spec"><small>نوع</small><b>ترش</b></div><div class="spec"><small>کیفیت</small><b>درجه‌یک</b></div><div class="spec"><small>مبدأ</small><b>سبزوار، خراسان رضوی</b></div></div>
+        </div>
       </div>
     </section>
 
@@ -153,6 +274,44 @@
   <script>
     const filters=document.querySelectorAll('.filter'),cards=document.querySelectorAll('.card');
     filters.forEach(b=>b.onclick=()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');cards.forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.type===b.dataset.filter)?'block':'none')});
+
+    function switchDetail(type,btn){
+      document.querySelectorAll('.product-detail').forEach(x=>x.classList.remove('active'));
+      document.querySelectorAll('.detail-tab').forEach(x=>x.classList.remove('active'));
+      document.getElementById('detail-'+type).classList.add('active');
+      if(btn) btn.classList.add('active');
+    }
+    function switchDetailById(type){
+      const idx=type==='raw'?0:1;
+      const btn=document.querySelectorAll('.detail-tab')[idx];
+      switchDetail(type,btn);
+    }
+    function chooseWeight(btn){
+      const detail=btn.closest('.product-detail');
+      detail.querySelectorAll('.weight-option').forEach(x=>x.classList.remove('active'));
+      btn.classList.add('active');
+      const price=Number(btn.dataset.price);
+      const priceEl=detail.querySelector('.final-price');
+      priceEl.dataset.unit=price;
+      const qty=Number(detail.querySelector('.qty-control span').textContent||1);
+      priceEl.textContent=new Intl.NumberFormat('fa-IR').format(price*qty)+' تومان';
+    }
+    function choosePack(btn){const box=btn.parentElement;box.querySelectorAll('.pack-option').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}
+    function changeDetailQty(btn,delta){
+      const control=btn.parentElement,span=control.querySelector('span');
+      let q=Math.max(1,Number(span.textContent||1)+delta);span.textContent=q;
+      const detail=btn.closest('.product-detail'),priceEl=detail.querySelector('.final-price'),unit=Number(priceEl.dataset.unit);
+      priceEl.textContent=new Intl.NumberFormat('fa-IR').format(unit*q)+' تومان';
+    }
+    function addDetailToCart(btn){
+      const detail=btn.closest('.product-detail'),name=detail.dataset.product;
+      const weight=detail.querySelector('.weight-option.active').dataset.weight;
+      const pack=detail.querySelector('.pack-option.active').textContent.trim();
+      const qty=detail.querySelector('.qty-control span').textContent;
+      for(let i=0;i<Number(qty);i++) cart.push(name+' — '+weight+' — '+pack);
+      document.getElementById('cartCount').textContent=cart.length;renderCart();openCart();
+    }
+
     function updateProductPrice(select){
       const price=Number(select.value);
       const priceEl=select.closest('.purchase-row').querySelector('.price');
