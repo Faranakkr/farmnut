@@ -33,7 +33,7 @@
     .section{max-width:1220px;margin:0 auto 78px;padding:0 24px}.section-title{text-align:center;margin-bottom:30px}.section-title small{color:var(--accent);font-weight:700;font-size:12px}.section-title h2{font-size:30px;margin:4px 0 6px}.section-title p{color:var(--muted);font-size:13px;margin:0}
     .filters{display:flex;justify-content:center;gap:7px;margin:0 0 25px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#fff;border-radius:5px;padding:8px 15px;cursor:pointer;font-size:12px}.filter.active{background:var(--green-dark);color:#fff;border-color:var(--green-dark)}
     .products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);position:relative;transition:.2s;overflow:hidden}.card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}.badge{position:absolute;top:12px;right:12px;background:#fff;padding:4px 9px;border-radius:4px;font-size:10px;z-index:2;border:1px solid var(--line)}
-    .product-art{height:245px;background:#f7f5ef;display:grid;place-items:center}.mini-bowl{width:145px;height:84px;border-radius:0 0 90px 90px;background:linear-gradient(#8b6748,#5a412d);position:relative;box-shadow:0 17px 25px rgba(63,47,33,.12)}.mini-bowl:before{content:"";position:absolute;left:7px;right:7px;top:-29px;height:58px;border-radius:50%;background:repeating-radial-gradient(ellipse at center,#d7c197 0 9px,#6e7c42 10px 13px,#e3cfaa 14px 21px)}
+    .product-art{height:245px;background:#f7f5ef;display:grid;place-items:center;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:cover;display:block}.mini-bowl{width:145px;height:84px;border-radius:0 0 90px 90px;background:linear-gradient(#8b6748,#5a412d);position:relative;box-shadow:0 17px 25px rgba(63,47,33,.12)}.mini-bowl:before{content:"";position:absolute;left:7px;right:7px;top:-29px;height:58px;border-radius:50%;background:repeating-radial-gradient(ellipse at center,#d7c197 0 9px,#6e7c42 10px 13px,#e3cfaa 14px 21px)}
     .card-body{padding:17px}.card h3{margin:0 0 6px;font-size:16px}.desc{font-size:12px;color:var(--muted);min-height:45px}.stock{font-size:11px;color:#66806a;margin-top:5px}.purchase-row{display:flex;align-items:center;gap:8px;margin-top:13px}.purchase-row select{flex:1;padding:8px 9px;border:1px solid var(--line);background:#fff;border-radius:4px;font-size:12px}.price{font-size:13px;font-weight:800;white-space:nowrap}.buy{width:100%;margin-top:10px;background:var(--green-dark);color:#fff;border:0;border-radius:4px;padding:10px;cursor:pointer;font-size:12px;font-weight:700}
     .story{display:grid;grid-template-columns:1fr 1fr;background:var(--green-soft);min-height:430px}.story-visual{background:linear-gradient(150deg,#d5dfcf,#edf0e7);display:grid;place-items:center;position:relative;overflow:hidden}.story-tree{font-size:115px;filter:saturate(.6);opacity:.88}.story-visual img{width:100%;height:100%;object-fit:cover;display:block}.story-copy{padding:55px 58px;display:flex;flex-direction:column;justify-content:center}.story-copy small{color:var(--accent);font-weight:700}.story-copy h2{font-size:31px;margin:7px 0 14px}.story-copy p{color:#5f6b62;font-size:14px}.story-points{display:grid;gap:10px;margin-top:12px}.story-point{display:flex;gap:10px;font-size:13px}.tick{width:21px;height:21px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--green);font-size:11px;flex:0 0 auto}
     .guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.guide{border-top:2px solid var(--green);padding:19px 4px}.guide .num{font-size:11px;color:var(--accent);font-weight:800}.guide h4{margin:7px 0 5px;font-size:14px}.guide p{margin:0;font-size:12px;color:var(--muted)}
@@ -80,13 +80,49 @@
     <section class="benefits"><div class="benefit"><strong>مستقیم از باغ</strong><span>بدون واسطه</span></div><div class="benefit"><strong>دستچین و درجه‌یک</strong><span>انتخاب محصول مرغوب</span></div><div class="benefit"><strong>بسته‌بندی تازه</strong><span>پس از سفارش</span></div><div class="benefit"><strong>ارسال سراسری</strong><span>به سراسر ایران</span></div></section>
 
     <section class="section" id="products">
-      <div class="section-title"><small>محصولات مزرعه پدر</small><h2>پسته‌های باغ</h2><p>چهار رقم منتخب برای شروع فروش آنلاین، هر کدام با موجودی محدود.</p></div>
+      <div class="section-title"><small>محصولات مزرعه پدر</small><h2>پسته‌های باغ</h2><p>محصولات منتخب باغ، با موجودی محدود و بسته‌بندی تازه پس از سفارش.</p></div>
       <div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="long">کشیده</button><button class="filter" data-filter="round">گرد</button></div>
       <div class="products">
         <article class="card" data-type="long"><span class="badge">لوکس</span><div class="product-art"><div class="mini-bowl"></div></div><div class="card-body"><h3>پسته اکبری ممتاز</h3><div class="desc">دانه‌های کشیده و درشت؛ مناسب پذیرایی و هدیه.</div><div class="stock">موجودی آغازین: ۲۰ کیلو</div><div class="purchase-row"><select><option>۲۵۰ گرم</option><option>۵۰۰ گرم</option><option>۱ کیلوگرم</option></select><span class="price">قیمت روز</span></div><button class="buy" onclick="addCart('پسته اکبری ممتاز')">افزودن به سبد</button></div></article>
         <article class="card" data-type="long"><span class="badge">محبوب</span><div class="product-art"><div class="mini-bowl"></div></div><div class="card-body"><h3>پسته احمدآقایی</h3><div class="desc">کشیده، خوش‌رنگ و همه‌پسند برای پذیرایی روزانه.</div><div class="stock">موجودی آغازین: ۲۰ کیلو</div><div class="purchase-row"><select><option>۲۵۰ گرم</option><option>۵۰۰ گرم</option><option>۱ کیلوگرم</option></select><span class="price">قیمت روز</span></div><button class="buy" onclick="addCart('پسته احمدآقایی')">افزودن به سبد</button></div></article>
         <article class="card" data-type="round"><span class="badge">روزانه</span><div class="product-art"><div class="mini-bowl"></div></div><div class="card-body"><h3>پسته فندقی</h3><div class="desc">گرد و خوش‌طعم؛ انتخاب مناسب برای مصرف خانوادگی.</div><div class="stock">موجودی آغازین: ۲۰ کیلو</div><div class="purchase-row"><select><option>۲۵۰ گرم</option><option>۵۰۰ گرم</option><option>۱ کیلوگرم</option></select><span class="price">قیمت روز</span></div><button class="buy" onclick="addCart('پسته فندقی')">افزودن به سبد</button></div></article>
-        <article class="card" data-type="round"><span class="badge">درشت</span><div class="product-art"><div class="mini-bowl"></div></div><div class="card-body"><h3>پسته کله‌قوچی</h3><div class="desc">دانه‌های گرد و درشت با ظاهر چشمگیر برای پذیرایی.</div><div class="stock">موجودی آغازین: ۲۰ کیلو</div><div class="purchase-row"><select><option>۲۵۰ گرم</option><option>۵۰۰ گرم</option><option>۱ کیلوگرم</option></select><span class="price">قیمت روز</span></div><button class="buy" onclick="addCart('پسته کله‌قوچی')">افزودن به سبد</button></div></article>
+        <article class="card" data-type="round">
+          <span class="badge">خام • درجه‌یک</span>
+          <div class="product-art"><img src="kham.png" alt="پسته کله‌قوچی خام درجه‌یک مزرعه پدر"></div>
+          <div class="card-body">
+            <h3>پسته کله‌قوچی خام درجه‌یک</h3>
+            <div class="desc">درشت، تازه و خام؛ مستقیم از باغ خانوادگی ما در سبزوار.</div>
+            <div class="stock">موجودی محدود</div>
+            <div class="purchase-row">
+              <select onchange="updateProductPrice(this)">
+                <option value="1375000">۲۵۰ گرم</option>
+                <option value="2750000">۵۰۰ گرم</option>
+                <option value="5500000" selected>۱ کیلوگرم</option>
+              </select>
+              <span class="price">۵٬۵۰۰٬۰۰۰ تومان</span>
+            </div>
+            <button class="buy" onclick="addCart('پسته کله‌قوچی خام درجه‌یک')">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="round">
+          <span class="badge">ترش • درجه‌یک</span>
+          <div class="product-art"><img src="torsh.png" alt="پسته کله‌قوچی ترش درجه‌یک مزرعه پدر"></div>
+          <div class="card-body">
+            <h3>پسته کله‌قوچی ترش درجه‌یک</h3>
+            <div class="desc">کله‌قوچی درشت با طعم ترش؛ مناسب پذیرایی و دوستداران طعم ترش.</div>
+            <div class="stock">موجودی محدود</div>
+            <div class="purchase-row">
+              <select onchange="updateProductPrice(this)">
+                <option value="1500000">۲۵۰ گرم</option>
+                <option value="3000000">۵۰۰ گرم</option>
+                <option value="6000000" selected>۱ کیلوگرم</option>
+              </select>
+              <span class="price">۶٬۰۰۰٬۰۰۰ تومان</span>
+            </div>
+            <button class="buy" onclick="addCart('پسته کله‌قوچی ترش درجه‌یک')">افزودن به سبد</button>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -117,6 +153,11 @@
   <script>
     const filters=document.querySelectorAll('.filter'),cards=document.querySelectorAll('.card');
     filters.forEach(b=>b.onclick=()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');cards.forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.type===b.dataset.filter)?'block':'none')});
+    function updateProductPrice(select){
+      const price=Number(select.value);
+      const priceEl=select.closest('.purchase-row').querySelector('.price');
+      priceEl.textContent=new Intl.NumberFormat('fa-IR').format(price)+' تومان';
+    }
     let cart=[];
     function addCart(name){cart.push(name);document.getElementById('cartCount').textContent=cart.length;renderCart();openCart()}
     function renderCart(){const el=document.getElementById('cartList');if(!cart.length){el.className='empty';el.innerHTML='سبد خرید هنوز خالی است.';return}el.className='';el.innerHTML=cart.map((x,i)=>`<div class="cart-item"><span>${x}</span><button class="close" onclick="removeItem(${i})">حذف</button></div>`).join('')}
